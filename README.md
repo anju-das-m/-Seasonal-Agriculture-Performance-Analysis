@@ -112,6 +112,132 @@ After the documented cleaning operations, the working dataset contained:
 | Missing values | 0 |
 | Duplicate rows | 0 |
 
+ # Exploratory Data Analysis
+
+The analysis was organized into the following sections:
+
+## 1. Univariate Analysis
+
+Crop distribution
+
+State distribution
+
+Seasonal distribution
+
+Irrigation method distribution
+
+Crop yield distribution
+
+Rainfall distribution
+
+Temperature distribution
+
+Profit distribution
+
+## 2. Bivariate Analysis
+
+Rainfall vs. Crop Yield
+
+Crop vs. Average Yield
+
+Fertilizer Usage vs. Crop Yield
+
+Crop vs. Agricultural Profit
+
+Crop Yield Distribution Across Seasons
+
+## 3. Multivariate Analysis
+
+Relationship between rainfall, fertilizer usage and crop yield
+
+Correlation analysis of agricultural variables
+
+Soil pH, soil moisture and crop yield comparison
+
+## 4. GroupBy Analysis
+
+Average crop yield by state
+
+Average profit by state
+
+Average rainfall by state
+
+Total production by state
+
+## 5. Pivot Table Analysis
+
+Average profit by crop and season
+
+Average crop yield by irrigation method and crop
+
+# 🔍 Key Findings
+
+The analysis revealed several interesting patterns in the dataset:
+
+**Crop Distribution:** Rice had the highest representation among the crops in the dataset.
+
+**Seasonal Distribution:** Kharif accounted for the largest share of agricultural records, followed by Rabi and Zaid.
+
+**Crop Yield:** Sugarcane recorded the highest average yield, while Pulses recorded the lowest.
+
+**Profitability:** Sugarcane and Chilli showed the highest average profits among the crops.
+
+**Profit and Loss:** Approximately 50.84% of records were profit-making, while 49.16% recorded losses.
+
+**State Performance:** Punjab recorded the highest average crop yield, average profit and total production among the states analyzed.
+
+**Rainfall and Yield:** The correlation between rainfall and crop yield was approximately +0.029, indicating a very weak positive linear relationship.
+
+**Fertilizer and Yield:** Fertilizer usage showed an almost negligible linear correlation with crop yield.
+
+**Seasonal Profitability:** Sugarcane and Chilli recorded positive average profits across all three seasons.
+
+**Irrigation Analysis:** Sugarcane showed substantially higher average yield across irrigation methods compared with the other crops.
+
+Note: These findings describe the dataset and do not establish causal relationships between agricultural factors and crop performance.
+
+## 📈 Visualizations
+
+The project includes different visualization techniques to explore agricultural patterns:
+
+Histograms
+
+Count plots
+
+Bar charts and horizontal bar charts
+
+Scatter plots
+
+Box plots
+
+Violin plots
+
+Heatmaps
+
+Grouped and stacked bar charts
+
+Donut charts
+
+A consistent green colour theme was used throughout the visualizations to reflect the agricultural domain.
+
+## 💡 Conclusion
+
+This project helped explore agricultural performance across different crops, states, seasons and farming practices.
+
+The analysis highlights variations in crop yield and profitability and demonstrates how Python-based exploratory data analysis can help identify meaningful patterns in agricultural datasets.
+
+It also demonstrates the importance of data cleaning, statistical analysis and visualization in transforming raw agricultural data into useful insights.
+
+## 📁 Project Files
+
+The repository contains:
+
+Main Project.ipynb – Jupyter Notebook containing data cleaning, exploratory analysis, visualizations and findings.
+
+Cleaned_Dataset.csv – Processed dataset used for analysis.
+
+README.md – Project documentation.
+
 ## 📁 Project Structure
 
 ```text
