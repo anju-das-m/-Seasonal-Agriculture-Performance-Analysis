@@ -240,7 +240,7 @@ A consistent green colour theme was used throughout the visualizations to reflec
 
 ## ⚠️ Project Limitations
 
-- The dataset covers only 3,999 farming records across selected states and crops.
+- The dataset covers only 4,000 farming records across selected states and crops.
 - Limited historical data restricts long-term trend analysis.
 - Correlation does not establish cause-and-effect relationships.
 - External factors such as market fluctuations and government policies are not fully considered.
