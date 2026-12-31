@@ -220,13 +220,35 @@ Donut charts
 
 A consistent green colour theme was used throughout the visualizations to reflect the agricultural domain.
 
-## 💡 Conclusion
+## 🌱 Key Insights
 
-This project helped explore agricultural performance across different crops, states, seasons and farming practices.
+1. **Crop Yield:** Average yield was 5.27 tonnes/hectare, with considerable variation across farming records.
+2. **Crop Profitability:** Sugarcane and chilli showed the highest reported profit values, while pulses, maize, rice and wheat recorded negative values.
+3. **Farm Profitability:** 2,033 records were profitable, whereas 1,966 resulted in losses.
+4. **State Performance:** Punjab recorded the highest production, while Punjab and Maharashtra showed the highest reported state-wise profit values.
+5. **Correlation Analysis:** Rainfall and fertilizer usage showed almost no linear correlation with crop yield.
+6. **Outlier Analysis:** Crop-wise IQR analysis reduced identified outliers from 302 to 1.
 
-The analysis highlights variations in crop yield and profitability and demonstrates how Python-based exploratory data analysis can help identify meaningful patterns in agricultural datasets.
+## 💡 Recommendations
 
-It also demonstrates the importance of data cleaning, statistical analysis and visualization in transforming raw agricultural data into useful insights.
+- Adopt crop-specific cultivation practices to improve yield.
+- Consider profitable crops based on local conditions and market demand.
+- Improve cost management to reduce farm-level losses.
+- Develop region-specific agricultural strategies.
+- Consider multiple environmental and soil factors when managing crop productivity.
+- Use crop-wise analysis for better agricultural planning.
+
+## ⚠️ Project Limitations
+
+- The dataset covers only 3,999 farming records across selected states and crops.
+- Limited historical data restricts long-term trend analysis.
+- Correlation does not establish cause-and-effect relationships.
+- External factors such as market fluctuations and government policies are not fully considered.
+- Regional farming and climatic variations may not be completely represented.
+
+## 🎯 Conclusion
+
+This project explored agricultural productivity, crop yield and profitability using Python. The analysis identified variations in crop performance and regional profitability, along with considerable farm-level financial losses. It highlighted the importance of crop-specific practices, cost management and region-based agricultural planning. Overall, the project demonstrates how data analytics can support informed agricultural decisions and improve farming sustainability.
 
 ## 📁 Project Files
 
@@ -281,11 +303,7 @@ jupyter notebook
 
 Update the dataset file path in the notebook to match your local project folder.
 
-## 🚧 Project Status
 
-**Current progress:** Data loading, initial inspection and data cleaning/preprocessing.
-
-Further exploratory analysis and visualisations will examine seasonal performance, crop-wise yield, state-wise production, environmental factors and agricultural profitability.
 
 ## 👩‍💻 Author
 
